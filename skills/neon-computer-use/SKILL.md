@@ -1,6 +1,6 @@
 ---
 name: neon-computer-use
-description: Low-token, high-accuracy Windows desktop Computer Use workflow optimized for Gemini 4 Neon via the neon-computer-use MCP server. Use when automating native Windows desktop applications, OS dialogs, or cross-app GUI workflows. Prefer the built-in browser subagent for standard web pages and native file/shell tools for file or CLI tasks.
+description: Low-token, high-accuracy Windows desktop Computer Use workflow optimized for Gemini 4 Neon via the neon-computer-use plugin's desktop MCP server. Use when automating native Windows desktop applications, OS dialogs, or cross-app GUI workflows. Prefer the built-in browser subagent for standard web pages and native file/shell tools for file or CLI tasks.
 ---
 
 # Neon Computer Use (Low-Token, High-Accuracy Windows GUI Automation)

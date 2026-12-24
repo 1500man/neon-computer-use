@@ -3,6 +3,7 @@
   "displayName": "Neon Computer Use",
   "description": "Low-token, high-accuracy Windows desktop Computer Use plugin optimized for Gemini 4 Neon: UIA-first zero-image inspection, 0-1000 DPI-aware normalized coordinates, Set-of-Mark overlays, multi-step batching, Japanese IME-safe typing, and HITL safety gates.",
   "version": "1.0.0",
+  "logo": "assets/logo.svg",
   "author": {
     "name": "1500man",
     "url": "https://github.com/1500man"

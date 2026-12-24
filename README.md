@@ -52,6 +52,15 @@ See [SECURITY.md](./SECURITY.md) for the complete security model.
 
 ## Installation / インストール
 
+### Option A: Antigravity CLI (Recommended / ワンコマンド導入)
+
+```powershell
+pip install Pillow==12.3.0
+agy plugin install https://github.com/1500man/neon-computer-use
+```
+
+### Option B: Manual Clone (Windows PowerShell)
+
 ```powershell
 git clone https://github.com/1500man/neon-computer-use.git
 cd neon-computer-use
