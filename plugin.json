@@ -1,0 +1,20 @@
+{
+  "name": "neon-computer-use",
+  "displayName": "Neon Computer Use",
+  "description": "Low-token, high-accuracy Windows desktop Computer Use plugin optimized for Gemini 4 Neon: UIA-first zero-image inspection, 0-1000 DPI-aware normalized coordinates, Set-of-Mark overlays, multi-step batching, Japanese IME-safe typing, and HITL safety gates.",
+  "version": "1.0.0",
+  "author": {
+    "name": "1500man",
+    "url": "https://github.com/1500man"
+  },
+  "homepage": "https://github.com/1500man/neon-computer-use",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/1500man/neon-computer-use"
+  },
+  "suggestedPrompts": [
+    "開いているWindowsアプリの一覧を確認して、指定したアプリを操作して",
+    "メモ帳を開いて今日の作業メモを日本語で入力して保存準備をして",
+    "指定したデスクトップアプリの画面を省トークンで確認して操作手順を実行して"
+  ]
+}

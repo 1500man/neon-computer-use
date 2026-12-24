@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local generated config (contains user-specific path)
+mcp_config.json
+
+# Logs & temporary captures
+*.log
+*.jsonl
+last_capture.*
+.DS_Store
+Thumbs.db

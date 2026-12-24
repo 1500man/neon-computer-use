@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "neon-computer-use": {
+      "command": "python",
+      "args": [
+        "C:/Users/<YOUR_USERNAME>/.gemini/config/plugins/neon-computer-use/server/main.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}
