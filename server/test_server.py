@@ -86,8 +86,12 @@ class TestSafetyGuard(unittest.TestCase):
 
     def test_blocks_self_window_and_dangerous_shortcuts_and_passwords(self) -> None:
         self.assertEqual(
-            self.guard.evaluate(action="click", intent="Click tab", window_title="Google Antigravity").risk_category,
+            self.guard.evaluate(action="click", intent="Click tab", window_title="Google Antigravity", process_name="Antigravity.exe").risk_category,
             "self_protection",
+        )
+        # Browser page mentioning "Antigravity" in its title must NOT be blocked by self_protection
+        self.assertTrue(
+            self.guard.evaluate(action="click", intent="Refresh page", window_title="Google Antigravity Docs - Vivaldi", process_name="vivaldi.exe").allowed
         )
         self.assertEqual(
             self.guard.evaluate(action="key_combination", intent="Delete file", key_combo="Shift+Delete", window_title="Explorer").risk_category,

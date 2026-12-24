@@ -120,8 +120,14 @@ class SafetyGuard:
                     confirm_token=self._issue_token(sig),
                 )
 
-        # 2. Protect Antigravity itself from accidental self-click loops
-        if not allow_self and window_title and SELF_PROTECT_RE.search(window_title):
+        # 2. Protect Antigravity itself from accidental self-click loops.
+        # Prefer process_name when available so browser tabs mentioning "Antigravity" are not false positives.
+        is_self_window = (
+            bool(SELF_PROTECT_RE.search(process_name))
+            if process_name
+            else bool(window_title and SELF_PROTECT_RE.search(window_title))
+        )
+        if not allow_self and is_self_window:
             sig = f"self:{action}:{window_title[:40]}"
             if not self._consume_token(confirm_token, sig):
                 return SafetyVerdict(
